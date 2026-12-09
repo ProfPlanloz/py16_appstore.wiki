@@ -13,6 +13,10 @@ PY16 Casino is a retro-style **5-in-1 casino collection** for the PY16 ecosystem
 - dynamic day/night title screen
 - distributed as a playable cartridge
 
+## Gameplay Video
+
+[![Watch Gameplay](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/watch?v=cKZdpLoOKUg)
+
 ## Media
 
 Add your own screenshots or GIFs here later.
@@ -27,7 +31,7 @@ Add your own screenshots or GIFs here later.
 
 ## License
 
-CC-BY-NC-4.0
+GPL V3
 
 ## Notes
 

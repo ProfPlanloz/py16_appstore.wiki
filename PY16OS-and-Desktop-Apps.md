@@ -13,6 +13,10 @@ The App Store repository helps showcase that side of the platform by including:
 - game apps
 - supporting icon and asset files
 
+## Gameplay Video
+
+[![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/watch?v=VWWxktw2q8Y)
+
 ## Example app categories
 
 - Productivity: **CALENDAR**, **SHEETS**
