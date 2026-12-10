@@ -10,13 +10,15 @@
 
 A retro-style collection of five casino games, with achievements and a dynamic day/night title screen.
 
+[![Watch Gameplay](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
+
 ## Get the game
 
 **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16casino.pdf)
 
 Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
 
-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
+[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player](https://profplanloz.github.io/py16-web-player/)
 
 ## Controls
 

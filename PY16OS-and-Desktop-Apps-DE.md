@@ -10,6 +10,8 @@ Der App Store enthält Programme, die speziell für **PY16OS** entwickelt wurden
 
 PY16OS ist eine fensterbasierte Desktop-Umgebung auf Basis der PY16-Fantasy-Konsole. Sie unterstützt einen Desktop, Fenster, Icons und installierbare Anwendungen. Der App Store zeigt Hilfsprogramme, Werkzeuge, Spiele und passende Assets.
 
+[![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
+
 [PY16OS-Cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [Anwendungsbibliothek](Application-Library-DE)
 
 ## Beispielkategorien

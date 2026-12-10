@@ -10,13 +10,15 @@
 
 Eine Retro-Sammlung aus fünf Casinospielen mit Erfolgssystem und dynamischem Tag-/Nacht-Titelbildschirm.
 
+[![Watch Gameplay](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
+
 ## Spiel herunterladen
 
 **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16casino.pdf)
 
 Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
 
-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
+[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player](https://profplanloz.github.io/py16-web-player/)
 
 ## Steuerung
 

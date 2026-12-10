@@ -10,6 +10,8 @@ The App Store includes content designed for **PY16OS**.
 
 PY16OS is a windowed desktop environment built on the PY16 fantasy console. It supports a desktop, windows, icons and installable app content. The App Store showcases utilities, tools, games and supporting assets.
 
+[![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
+
 [PY16OS cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [Application Library](Application-Library)
 
 ## Example app categories
