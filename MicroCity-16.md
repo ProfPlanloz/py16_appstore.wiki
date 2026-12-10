@@ -1,14 +1,18 @@
 # MicroCity 16
 
+**🇬🇧 English** | [🇩🇪 Deutsch](MicroCity-16-DE)
+
+---
+
 **Type:** PDF cartridge  
-**Genre:** Simulation / city builder  
+**Genre:** City simulation / city builder  
 **Repository file:** `carts/microcity_16.pdf`
 
-MicroCity 16 is a city simulation title in the PY16 ecosystem.
+A city simulation title in the PY16 ecosystem.
 
 ## Media
 
-Add your own screenshots or GIFs here later.
+Screenshots or GIFs can be added later. Example path (not an existing verified image):
 
 ```markdown
 ![MicroCity 16 Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/microcity_16/gameplay.png)
@@ -25,3 +29,5 @@ EN, DE
 ## License
 
 GPL V3
+
+[Back to Game Library](Game-Library)

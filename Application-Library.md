@@ -1,6 +1,10 @@
 # Application Library
 
-The PY16 App Store also contains desktop-style and utility-oriented software.
+**🇬🇧 English** | [🇩🇪 Deutsch](Application-Library-DE)
+
+---
+
+The PY16 App Store also contains desktop-style software and utilities.
 
 ## Applications in `apps/`
 
@@ -9,8 +13,8 @@ The PY16 App Store also contains desktop-style and utility-oriented software.
 | B-IMG | Graphics / tool | Graphics program for `.p16img` |
 | CALENDAR | App | Calendar app |
 | CANVAS256 | Graphics / tool | Graphics program for `.p16canvas` |
-| CRYPTO | Finance / live | Crypto live prices |
-| EXCHANGE | Finance / live | Exchange live prices |
+| CRYPTO | Finance / live | Live crypto prices |
+| EXCHANGE | Finance / live | Live exchange rates |
 | NEWS | RSS / live | RSS feed reader |
 | OLLAMA | AI / chat | Ollama chat app |
 | QRCODE | Utility | QR code generator |
@@ -19,28 +23,19 @@ The PY16 App Store also contains desktop-style and utility-oriented software.
 
 ## App-style games in `apps/`
 
-The following entries are game-oriented but are also structured as apps:
-
 - ARKANOID
 - MAHJONG
-- MINEN
+- MINEN (Minesweeper)
 - OICHIKABU
 - SUDOKU
 - VPOKER
 
 ## Why this matters
 
-These applications help show that the PY16 ecosystem is not only for games. The App Store can also distribute:
-
-- creative tools
-- information apps
-- utilities
-- desktop apps
-- mini-games
+The PY16 ecosystem is not limited to games. The App Store also distributes creative tools, information apps, utilities, desktop apps and mini-games.
 
 ## For developers
 
-If you want to build your own desktop app for **PY16OS**, see:
+To build your own PY16OS desktop app, see [PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps) and the [main PY16 repository](https://github.com/ProfPlanloz/py16).
 
-- [PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
-- the main `py16` repository: [py16](https://github.com/ProfPlanloz/py16)
+[Browse app files](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps).

@@ -1,5 +1,7 @@
 ## PY16 App Store Wiki
 
+### 🇬🇧 English
+
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Game Library](Game-Library)
@@ -10,10 +12,23 @@
 - [Index Specification](Index-Specification)
 - [Contributing Content](Contributing-Content)
 
-### Featured Games
-- [PY16 Casino](PY16-Casino)
-- [Killerland99](Killerland99)
-- [MicroCity 16](MicroCity-16)
-- [PY16 Backgammon](PY16-Backgammon)
-- [Tux Adventure](Tux-Adventure)
-- [CUP16](CUP16)
+### 🇩🇪 Deutsch
+
+- [Startseite](Home-DE)
+- [Erste Schritte](Getting-Started-DE)
+- [Spielebibliothek](Game-Library-DE)
+- [Anwendungsbibliothek](Application-Library-DE)
+- [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
+- [Asset-Bibliothek](Asset-Library-DE)
+- [Dateitypen und Formate](File-Types-and-Formats-DE)
+- [Index-Spezifikation](Index-Specification-DE)
+- [Eigene Inhalte beitragen](Contributing-Content-DE)
+
+### Featured Games / Ausgewählte Spiele
+
+- **PY16 Casino** · [EN](PY16-Casino) · [DE](PY16-Casino-DE)
+- **Killerland99** · [EN](Killerland99) · [DE](Killerland99-DE)
+- **MicroCity 16** · [EN](MicroCity-16) · [DE](MicroCity-16-DE)
+- **PY16 Backgammon** · [EN](PY16-Backgammon) · [DE](PY16-Backgammon-DE)
+- **Tux Adventure** · [EN](Tux-Adventure) · [DE](Tux-Adventure-DE)
+- **CUP16** · [EN](CUP16) · [DE](CUP16-DE)

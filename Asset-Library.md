@@ -1,12 +1,14 @@
 # Asset Library
 
-The App Store repository also contains non-game assets and native file-format examples.
+**🇬🇧 English** | [🇩🇪 Deutsch](Asset-Library-DE)
+
+---
+
+The App Store also contains non-game assets and examples of native file formats.
 
 ## Wallpapers / canvas artworks
 
-Stored in `p16canvas/`.
-
-Examples include:
+Stored in [`p16canvas/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/p16canvas).
 
 - BOAT
 - CARSTEL
@@ -20,13 +22,11 @@ Examples include:
 - SKY 2
 - SPACE
 
-These files are useful both as content and as examples of the `.p16canvas` format.
+These files can be used as creative assets and examples of the `.p16canvas` format. Existing PNG previews are available in [`previews/canvas/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/previews/canvas).
 
 ## Icons
 
-Stored in `p16img/`.
-
-Examples include:
+Stored in [`p16img/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/p16img).
 
 - APPEL
 - CHEFHAT
@@ -44,19 +44,9 @@ Examples include:
 
 Stored in `p16mov/` and `p16sheet/`.
 
-Examples include:
-
 - `p16mov/test.p16mov`
 - `p16sheet/ball.p16sheet`
 
 ## Why these assets matter
 
-The App Store is not limited to games. It also acts as a showcase for the broader PY16 creative toolchain, including:
-
-- pixel art
-- icon design
-- wallpapers
-- animation
-- native format examples
-
-This makes the repository useful for players, creators, and developers alike.
+The App Store showcases the broader PY16 creative toolchain: pixel art, icon design, wallpapers, animation and native format examples. It is useful for players, creators and developers. Check the license in the [index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) before reuse.

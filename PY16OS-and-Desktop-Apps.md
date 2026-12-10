@@ -1,21 +1,16 @@
 # PY16OS and Desktop Apps
 
-The App Store includes content designed for **PY16OS**, the desktop-style environment available in the PY16 ecosystem.
+**🇬🇧 English** | [🇩🇪 Deutsch](PY16OS-and-Desktop-Apps-DE)
+
+---
+
+The App Store includes content designed for **PY16OS**.
 
 ## What PY16OS is
 
-PY16OS is a windowed desktop environment built on top of the PY16 fantasy console. It supports a desktop, windows, icons, and installable app content.
+PY16OS is a windowed desktop environment built on the PY16 fantasy console. It supports a desktop, windows, icons and installable app content. The App Store showcases utilities, tools, games and supporting assets.
 
-The App Store repository helps showcase that side of the platform by including:
-
-- utility apps
-- tool apps
-- game apps
-- supporting icon and asset files
-
-## Gameplay Video
-
-[![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/watch?v=VWWxktw2q8Y)
+[PY16OS cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [Application Library](Application-Library)
 
 ## Example app categories
 
@@ -27,20 +22,13 @@ The App Store repository helps showcase that side of the platform by including:
 
 ## App development
 
-The main `py16` repository contains an AI cheat sheet for writing **py16OS plugin apps**.
+The [main PY16 repository](https://github.com/ProfPlanloz/py16) contains an AI cheat sheet for writing PY16OS plugin apps: `ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`.
 
-Relevant resource:
+The applications in the App Store are useful examples for developing your own compatible software.
 
-- `ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`
+## Suggested future additions
 
-This makes the App Store not only a download catalog, but also a useful set of examples for building your own PY16OS-compatible software.
-
-## Suggested future additions for this page
-
-Later, you can enrich this page with:
-
-- screenshots of the desktop
-- screenshots of individual apps
-- links to demo videos or Shorts
-- a short installation guide
-- a list of recommended starter apps
+- Desktop and app screenshots
+- Demo videos or Shorts
+- A short installation guide
+- Recommended starter apps

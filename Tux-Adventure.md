@@ -1,14 +1,18 @@
 # Tux Adventure
 
+**🇬🇧 English** | [🇩🇪 Deutsch](Tux-Adventure-DE)
+
+---
+
 **Type:** PDF cartridge  
 **Genre:** Platformer  
 **Repository file:** `carts/tux_adventure_gemini_code_test2.pdf`
 
-Tux Adventure is a platform game distributed through the PY16 App Store.
+A platform game distributed through the PY16 App Store.
 
 ## Media
 
-Add your own screenshots or GIFs here later.
+Screenshots or GIFs can be added later. Example path (not an existing verified image):
 
 ```markdown
 ![Tux Adventure Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/tux_adventure/gameplay.png)
@@ -21,3 +25,5 @@ Add your own screenshots or GIFs here later.
 ## License
 
 CC0-1.0
+
+[Back to Game Library](Game-Library)

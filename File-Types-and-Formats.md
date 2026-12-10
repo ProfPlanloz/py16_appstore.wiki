@@ -1,13 +1,17 @@
 # File Types and Formats
 
-The PY16 App Store includes several content types used across the PY16 ecosystem.
+**🇬🇧 English** | [🇩🇪 Deutsch](File-Types-and-Formats-DE)
 
-## Main content types in this repository
+---
+
+The App Store includes several content types used across the PY16 ecosystem.
+
+## Main file types
 
 | Format | Purpose |
 | --- | --- |
-| `.pdf` | Playable PDF cartridges / distributed carts |
-| `.py` | Python-based application or game source |
+| `.pdf` | Playable PDF cartridges |
+| `.py` | Python application or game source |
 | `.p16img` | Native icon / image format |
 | `.p16canvas` | Full-size pixel canvas artwork |
 | `.p16mov` | Animation / motion content |
@@ -18,18 +22,15 @@ The PY16 App Store includes several content types used across the PY16 ecosystem
 
 | Folder | Description |
 | --- | --- |
-| `apps/` | App and utility entries, including some games |
-| `carts/` | PDF cartridges and larger packaged content |
-| `p16canvas/` | Wallpaper and canvas artworks |
-| `p16img/` | Icon files |
+| `apps/` | Apps, utilities and some games |
+| `carts/` | PDF cartridges and packaged content |
+| `p16canvas/` | Wallpapers and canvas artwork |
+| `p16img/` | Icons |
 | `p16mov/` | Motion / animation files |
 | `p16sheet/` | Sheet-based animations |
-| `license/` | License-related supporting files |
+| `license/` | License-related files |
+| `previews/` | Preview images |
 
 ## Related documentation
 
-For deeper technical information, see the core project:
-
-- [PY16](https://github.com/ProfPlanloz/py16)
-
-That repository contains the main runtime documentation and additional format-oriented cheat sheets.
+The [main PY16 project](https://github.com/ProfPlanloz/py16) contains runtime documentation and format-oriented cheat sheets.
