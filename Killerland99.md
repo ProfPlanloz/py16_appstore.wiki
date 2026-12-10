@@ -20,7 +20,7 @@ A horror-themed twin-stick shooter for the PY16 Fantasy Console.
 
 Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
 
-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
+[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player](https://profplanloz.github.io/py16-web-player/)
 
 ## Controls
 
