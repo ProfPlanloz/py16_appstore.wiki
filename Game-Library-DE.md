@@ -2,51 +2,58 @@
 
 [🇬🇧 English](Game-Library) | **🇩🇪 Deutsch**
 
+[Startseite](Home-DE) · [Erste Schritte](Getting-Started-DE) · [Anwendungsbibliothek](Application-Library-DE)
+
 ---
 
-Eine Übersicht über die Spiele im PY16 App Store.
+**Entdecke 13 Spiele: 7 PDF-Cartridges und 6 PY16OS-Desktop-Spiele.**
 
-## Ausgewählte Cartridges
+Wähle einen Titel für Details, Download und verfügbare Steuerungshinweise. Der Sprachwechsel ändert die Wiki-Sprache, nicht die Sprache des Spiels.
 
-| Titel | Typ | Genre | Link |
+## 🎮 PDF-Cartridges
+
+Für die native PY16 Fantasy Console. Die Browser-Kompatibilität einzelner Titel ist nicht geprüft.
+
+| Spiel | Genre | Sprachen | Download |
 | --- | --- | --- | --- |
-| PY16 Casino | PDF-Cartridge | Casino-Sammlung | [PY16 Casino](PY16-Casino-DE) |
-| Killerland99 | PDF-Cartridge | Twin-Stick-Shooter / Horror | [Killerland99](Killerland99-DE) |
-| MicroCity 16 | PDF-Cartridge | Stadtsimulation / Aufbauspiel | [MicroCity 16](MicroCity-16-DE) |
-| PY16 Backgammon | PDF-Cartridge | Brettspiel | [PY16 Backgammon](PY16-Backgammon-DE) |
-| Tux Adventure | PDF-Cartridge | Jump ’n’ Run | [Tux Adventure](Tux-Adventure-DE) |
-| CUP16 | PDF-Cartridge | Fußball | [CUP16](CUP16-DE) |
-| Chess Sunfish | PDF-Cartridge | Schach | [PDF](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16chess_sunfish.pdf) |
-| Boot Cart | PDF-Cartridge | System / Launcher | [PDF](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/boot_cart.pdf) |
+| **[PY16 Casino](PY16-Casino-DE)** | Casino-Sammlung | EN, DE, ES, PT, RO | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf) |
+| **[Killerland99](Killerland99-DE)** | Twin-Stick-Shooter / Horror | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf) |
+| **[MicroCity 16](MicroCity-16-DE)** | Stadtsimulation | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf) |
+| **[PY16 Backgammon](PY16-Backgammon-DE)** | Brettspiel | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf) |
+| **[Tux Adventure](Tux-Adventure-DE)** | Jump ’n’ Run | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure_gemini_code_test2.pdf) |
+| **[CUP16](CUP16-DE)** | Fußball | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf) |
+| **[PY16 Chess / Sunfish](Chess-Sunfish-DE)** | Schach | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf) |
 
-## PY16OS-Spiele
+## 🖥️ PY16OS-Spiele
 
-- ARKANOID
-- MAHJONG
-- MINEN (Minesweeper)
-- OICHIKABU
-- SUDOKU
-- VPOKER
+Desktop-Spiele als Python-Plugins mit passenden Icons.
 
-Siehe [Anwendungsbibliothek](Application-Library-DE).
+| Spiel | Genre | Sprachen | Dateien |
+| --- | --- | --- | --- |
+| **[ARKANOID](Arkanoid-DE)** | Arcade / Breakout | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add) |
+| **[MAHJONG](Mahjong-DE)** | Steinrätsel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app) |
+| **[MINEN (Minesweeper)](Minesweeper-DE)** | Logikrätsel | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app) |
+| **[OICHIKABU](Oichi-Kabu-DE)** | Kartenspiel | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app) |
+| **[SUDOKU](Sudoku-DE)** | Zahlenrätsel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app) |
+| **[VPOKER / V-POKER](Video-Poker-DE)** | Kartenspiel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app) |
 
-## Empfohlener Aufbau einer Spieleseite
+— = im Index nicht angegeben.
 
-1. Kurzbeschreibung
-2. Screenshot des Titelbildschirms
-3. Gameplay-Screenshot oder GIF
-4. Download / Dateilink
-5. Steuerung
-6. Lizenz
-7. Entwicklungshinweise
-8. Optionale Videolinks
+## ⚙️ System-Cartridges
 
-## Screenshots hinzufügen
+Diese stehen separat, da es sich um Systemsoftware statt Spiele handelt.
 
-Speichere Screenshots im Repository und binde sie über Raw-Links ein. Beispielpfad (noch nicht als vorhandenes Bild bestätigt):
+| Titel | Zweck | Download |
+| --- | --- | --- |
+| Boot Cart | System / Launcher | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/boot_cart.pdf) |
+| [PY16OS](PY16OS-and-Desktop-Apps-DE) | Desktop-Umgebung mit Fenstern | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16os.pdf) |
 
-```markdown
-![Killerland99](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/killerland99/gameplay.png)
-```
+## Spielen und entdecken
 
-Das funktioniert sowohl mit statischen Bildern als auch animierten GIFs.
+[PY16 installieren](https://github.com/ProfPlanloz/py16) · [Web Player öffnen](https://profplanloz.github.io/py16-web-player/) · [Wallpaper-Galerie](Wallpaper-Gallery-DE)
+
+Cartridges und Python-Apps enthalten ausführbaren Code. Verwende ausschließlich vertrauenswürdige Software.
+
+---
+
+[Startseite](Home-DE) · [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)

@@ -2,43 +2,46 @@
 
 **🇬🇧 English** | [🇩🇪 Deutsch](PY16-Casino-DE)
 
+[Home](Home) · [Game Library](Game-Library) · [Getting Started](Getting-Started)
+
 ---
 
-**Type:** PDF cartridge  
-**Genre:** Casino collection  
-**Repository file:** `carts/py16casino.pdf`
+**Casino collection** · PDF cartridge
 
-A retro-style **5-in-1 casino collection** for the PY16 ecosystem.
+A retro-style collection of five casino games, with achievements and a dynamic day/night title screen.
 
-## Highlights
+## Get the game
 
-- Five included games
-- Achievement system
-- Dynamic day/night title screen
-- Distributed as a playable cartridge
+**[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16casino.pdf)
+
+Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
+
+[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
+
+## Controls
+
+Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
+
+## Game details
+
+| Field | Value |
+| --- | --- |
+| Version | 1.0 |
+| Created (catalog) | 2026-02-24 |
+| Game languages | EN, DE, ES, PT, RO |
+| Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+| License (catalog) | GPL V3 |
+
+**License note:** The current index declares GPL V3, while an earlier wiki version stated CC-BY-NC-4.0. The owner needs to clarify the applicable license before reuse.
 
 ## Media
 
-Screenshots or GIFs can be added later. Example path (not an existing verified image):
+Gameplay screenshots and videos are not yet linked on this page.
 
-```markdown
-![PY16 Casino Title Screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/py16casino/title.png)
-```
+[Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 
-## Download
+**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
 
-- [Open the cartridge on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16casino.pdf)
+---
 
-## Languages
-
-EN, DE, ES, PT, RO
-
-## License
-
-The current [catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) declares `GPL V3`; the earlier Wiki stated `CC-BY-NC-4.0`. This discrepancy needs clarification by the project owner. Verify the applicable license before reuse.
-
-## Notes
-
-Future additions may include gameplay screenshots, feature descriptions or YouTube Shorts.
-
-[Back to Game Library](Game-Library)
+[Home](Home) · [Game Library](Game-Library) · [Getting Started](Getting-Started)

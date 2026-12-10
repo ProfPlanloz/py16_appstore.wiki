@@ -8,6 +8,8 @@ The App Store also contains non-game assets and examples of native file formats.
 
 ## Wallpapers / canvas artworks
 
+[Browse the Wallpaper Gallery](Wallpaper-Gallery) for previews, credits and downloads.
+
 Stored in [`p16canvas/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/p16canvas).
 
 - BOAT

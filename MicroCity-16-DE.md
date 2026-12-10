@@ -2,32 +2,44 @@
 
 [🇬🇧 English](MicroCity-16) | **🇩🇪 Deutsch**
 
+[Startseite](Home-DE) · [Spielebibliothek](Game-Library-DE) · [Erste Schritte](Getting-Started-DE)
+
 ---
 
-**Typ:** PDF-Cartridge  
-**Genre:** Stadtsimulation / Aufbauspiel  
-**Repository-Datei:** `carts/microcity_16.pdf`
+**Stadtsimulation** · PDF-Cartridge
 
-Eine Stadtsimulation für das PY16-Ökosystem.
+Eine Städtebau-Simulation für das PY16-Ökosystem.
+
+## Spiel herunterladen
+
+**[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/microcity_16.pdf)
+
+Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+
+[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
+
+## Steuerung
+
+Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
+
+## Spieldetails
+
+| Feld | Angabe |
+| --- | --- |
+| Version | 1.0 |
+| Erstellt (Katalog) | 2025-12-06 |
+| Spielsprachen | EN, DE |
+| Mitwirkende (Katalog) | PROFPLANLOZ / CHATGPT |
+| Lizenz (Katalog) | GPL V3 |
 
 ## Medien
 
-Screenshots oder GIFs können später ergänzt werden. Beispielpfad (kein als vorhanden bestätigtes Bild):
+Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
 
-```markdown
-![MicroCity 16 Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/microcity_16/gameplay.png)
-```
+[Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 
-## Download
+**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
 
-- [Cartridge auf GitHub öffnen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/microcity_16.pdf)
+---
 
-## Sprachen
-
-EN, DE
-
-## Lizenz
-
-GPL V3
-
-[Zurück zur Spielebibliothek](Game-Library-DE)
+[Startseite](Home-DE) · [Spielebibliothek](Game-Library-DE) · [Erste Schritte](Getting-Started-DE)

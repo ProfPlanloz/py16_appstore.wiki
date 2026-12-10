@@ -2,28 +2,44 @@
 
 [🇬🇧 English](Tux-Adventure) | **🇩🇪 Deutsch**
 
+[Startseite](Home-DE) · [Spielebibliothek](Game-Library-DE) · [Erste Schritte](Getting-Started-DE)
+
 ---
 
-**Typ:** PDF-Cartridge  
-**Genre:** Jump ’n’ Run  
-**Repository-Datei:** `carts/tux_adventure_gemini_code_test2.pdf`
+**Jump ’n’ Run** · PDF-Cartridge
 
-Ein Jump ’n’ Run aus dem PY16 App Store.
+Ein Jump-’n’-Run-Abenteuer als spielbare PY16-Cartridge.
+
+## Spiel herunterladen
+
+**[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure_gemini_code_test2.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/tux_adventure_gemini_code_test2.pdf)
+
+Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+
+[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
+
+## Steuerung
+
+Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
+
+## Spieldetails
+
+| Feld | Angabe |
+| --- | --- |
+| Version | 1.0 |
+| Erstellt (Katalog) | 2026-05-12 |
+| Spielsprachen | EN |
+| Mitwirkende (Katalog) | GEMINI / PROFPLANLOZ |
+| Lizenz (Katalog) | CC0-1.0 |
 
 ## Medien
 
-Screenshots oder GIFs können später ergänzt werden. Beispielpfad (kein als vorhanden bestätigtes Bild):
+Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
 
-```markdown
-![Tux Adventure Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/tux_adventure/gameplay.png)
-```
+[Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 
-## Download
+**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
 
-- [Cartridge auf GitHub öffnen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/tux_adventure_gemini_code_test2.pdf)
+---
 
-## Lizenz
-
-CC0-1.0
-
-[Zurück zur Spielebibliothek](Game-Library-DE)
+[Startseite](Home-DE) · [Spielebibliothek](Game-Library-DE) · [Erste Schritte](Getting-Started-DE)

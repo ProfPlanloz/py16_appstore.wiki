@@ -8,6 +8,8 @@ Der App Store enthält neben Spielen auch kreative Assets und Beispiele für nat
 
 ## Hintergrundbilder / Canvas-Grafiken
 
+[Zur Wallpaper-Galerie](Wallpaper-Gallery-DE) mit Vorschaubildern, Urheberangaben und Downloads.
+
 Zu finden in [`p16canvas/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/p16canvas).
 
 - BOAT

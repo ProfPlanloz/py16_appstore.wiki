@@ -2,32 +2,44 @@
 
 **🇬🇧 English** | [🇩🇪 Deutsch](PY16-Backgammon-DE)
 
+[Home](Home) · [Game Library](Game-Library) · [Getting Started](Getting-Started)
+
 ---
 
-**Type:** PDF cartridge  
-**Genre:** Board game  
-**Repository file:** `carts/py16_backgammon.pdf`
+**Board game** · PDF cartridge
 
 The classic board game brought to the PY16 ecosystem.
 
+## Get the game
+
+**[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16_backgammon.pdf)
+
+Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
+
+[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
+
+## Controls
+
+Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
+
+## Game details
+
+| Field | Value |
+| --- | --- |
+| Version | 1.0 |
+| Created (catalog) | 2025-10-26 |
+| Game languages | EN |
+| Credits (catalog) | PROFPLANLOZ / GEMINI / CHATGPT |
+| License (catalog) | GPL V3 |
+
 ## Media
 
-Screenshots or GIFs can be added later. Example path (not an existing verified image):
+Gameplay screenshots and videos are not yet linked on this page.
 
-```markdown
-![PY16 Backgammon Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/py16_backgammon/gameplay.png)
-```
+[Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 
-## Download
+**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
 
-- [Open the cartridge on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16_backgammon.pdf)
+---
 
-## Languages
-
-EN
-
-## License
-
-GPL V3
-
-[Back to Game Library](Game-Library)
+[Home](Home) · [Game Library](Game-Library) · [Getting Started](Getting-Started)
