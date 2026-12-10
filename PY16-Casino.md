@@ -34,8 +34,6 @@ Game-specific controls have not yet been verified. See the instructions supplied
 | Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
 | License (catalog) | GPL V3 |
 
-**License note:** The current index declares GPL V3, while an earlier wiki version stated CC-BY-NC-4.0. The owner needs to clarify the applicable license before reuse.
-
 ## Media
 
 Gameplay screenshots and videos are not yet linked on this page.

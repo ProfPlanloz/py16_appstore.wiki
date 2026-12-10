@@ -12,7 +12,7 @@ Ein Breakout-Spiel mit Power-ups, endlosen Levels und dauerhaft gespeicherten Hi
 
 ## Spiel herunterladen
 
-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_add/arkanoid_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_add/arkanoid_app.p16img)
+**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.p16img)
 
 Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
 

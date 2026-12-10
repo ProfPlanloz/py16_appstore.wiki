@@ -12,7 +12,7 @@ A brick-breaking game with power-ups, endless levels and persistent high scores.
 
 ## Get the game
 
-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_add/arkanoid_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_add/arkanoid_app.p16img)
+**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.p16img)
 
 This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
 

@@ -22,7 +22,7 @@ Der Web Player unterstützt kompatible Cartridges; nicht alle Spiele oder Deskto
 
 | [🎨 Kreative Assets](Asset-Library-DE) | [🖼️ Wallpaper](Wallpaper-Gallery-DE) |
 | :--- | :--- |
-| Icons, Pixel-Art und Animationen. | Canvas-Galerie mit Vorschauen und Downloads entdecken. |
+| [Icons und Pixel-Art](Icon-Gallery-DE) · [Animationen](Animation-Gallery-DE) | Canvas-Galerie mit Vorschauen und Downloads entdecken. |
 
 ## Ausgewählte Spiele
 

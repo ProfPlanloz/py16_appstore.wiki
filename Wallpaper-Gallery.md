@@ -31,9 +31,9 @@ Explore the wallpaper collection for PY16OS. Available previews show native `.p1
 
 | Mountain | PY16_2 |
 | :---: | :---: |
-| [![Mountain](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/mountain.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/mountain.png) | *PNG preview not yet available* |
+| [![Mountain](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/mountain.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/mountain.png) | [![PY16_2](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/py16_2.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/py16_2.png) |
 | Credit: Gemini | Credit: ProfPlanloz |
-| [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/mountain.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/mountain.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/mountain.png) | [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/py16_2.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/py16_2.p16canvas) |
+| [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/mountain.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/mountain.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/mountain.png) | [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/py16_2.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/py16_2.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/py16_2.png) |
 
 | Sky 1 | Sky 2 |
 | :---: | :---: |
@@ -43,9 +43,9 @@ Explore the wallpaper collection for PY16OS. Available previews show native `.p1
 
 | Space |
 | :---: |
-| *PNG preview not yet available* |
+| [![Space](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/space.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/space.png) |
 | Credit: ProfPlanloz |
-| [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/space.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/space.p16canvas) |
+| [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/space.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/space.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/space.png) |
 
 ## Using the wallpapers
 

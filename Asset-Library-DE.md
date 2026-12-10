@@ -4,51 +4,19 @@
 
 ---
 
-Der App Store enthält neben Spielen auch kreative Assets und Beispiele für native Dateiformate.
+Hier findest du 24 kreative Assets für das PY16-Ökosystem: 11 Wallpaper, 11 Icons und 2 Animationen. Alle Einträge sind laut aktuellem Katalog mit CC0 1.0 gekennzeichnet. Die nativen Originaldateien bleiben erhalten; PNGs und GIFs sind zusätzliche Vorschauen.
 
-## Hintergrundbilder / Canvas-Grafiken
+| Galerie | Vorschau | Umfang |
+| :--- | :---: | :--- |
+| [Wallpaper-Galerie](Wallpaper-Gallery-DE) | [![Wallpaper-Galerie](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/forest.png)](Wallpaper-Gallery-DE) | 11 · `.p16canvas` |
+| [Icon- und Pixel-Art-Galerie](Icon-Gallery-DE) | [![Icon- und Pixel-Art-Galerie](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/monster.png)](Icon-Gallery-DE) | 11 · `.p16img` |
+| [Animationsgalerie](Animation-Gallery-DE) | [![Animationsgalerie](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/animations/ball.gif)](Animation-Gallery-DE) | 2 · `.p16sheet` / `.p16mov` |
 
-[Zur Wallpaper-Galerie](Wallpaper-Gallery-DE) mit Vorschaubildern, Urheberangaben und Downloads.
+## Erstellen und weiterverwenden
 
-Zu finden in [`p16canvas/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/p16canvas).
+- [B-IMG](B-IMG-DE): Pixel-Art und Icons.
+- [CANVAS256](Canvas256-DE): Canvas-Grafiken und Wallpaper.
+- [PY16 Studio](https://github.com/ProfPlanloz/py16_studio): Kreativwerkzeuge.
+- [Dateitypen und Formate](File-Types-and-Formats-DE): technische Grundlagen.
 
-- BOAT
-- CARSTEL
-- FOREST
-- FOREST 2
-- KILLERLAND99 Hintergrundbild
-- LOVECRAFT
-- MOUNTAIN
-- PY16_2
-- SKY 1
-- SKY 2
-- SPACE
-
-Die Dateien sind sowohl kreative Inhalte als auch Beispiele für das `.p16canvas`-Format. Vorhandene PNG-Vorschaubilder findest du in [`previews/canvas/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/previews/canvas).
-
-## Icons
-
-Zu finden in [`p16img/`](https://github.com/ProfPlanloz/py16_appstore/tree/main/p16img).
-
-- APPEL
-- CHEFHAT
-- DATASTORAGE
-- DRESS1
-- HEART
-- MONSTER
-- ROSE
-- SLOT
-- SUNFLOWER
-- TRAIN
-- VIRUSSCAN
-
-## Animationen
-
-Zu finden in `p16mov/` und `p16sheet/`.
-
-- `p16mov/test.p16mov`
-- `p16sheet/ball.p16sheet`
-
-## Warum diese Assets wichtig sind
-
-Der App Store präsentiert die vielseitigen PY16-Kreativwerkzeuge: Pixel-Art, Icon-Design, Hintergrundbilder, Animationen und Beispiele für native Dateiformate. Damit ist er für Spieler, Kreative und Entwickler gleichermaßen interessant. Prüfe vor der Weiterverwendung die Lizenz im [Index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json).
+[Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Startseite](Home-DE)

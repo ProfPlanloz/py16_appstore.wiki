@@ -22,7 +22,7 @@ The Web Player supports compatible cartridges; not all games or desktop applicat
 
 | [🎨 Creative assets](Asset-Library) | [🖼️ Wallpapers](Wallpaper-Gallery) |
 | :--- | :--- |
-| Icons, pixel art and animations. | Explore the canvas gallery with previews and downloads. |
+| [Icons and pixel art](Icon-Gallery) · [Animations](Animation-Gallery) | Explore the canvas gallery with previews and downloads. |
 
 ## Featured games
 

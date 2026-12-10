@@ -34,8 +34,6 @@ Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Ca
 | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
 | Lizenz (Katalog) | GPL V3 |
 
-**Lizenzhinweis:** Der aktuelle Index nennt GPL V3, während eine frühere Wiki-Fassung CC-BY-NC-4.0 nannte. Der Projektinhaber muss die tatsächlich geltende Lizenz vor einer Weiterverwendung klären.
-
 ## Medien
 
 Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
