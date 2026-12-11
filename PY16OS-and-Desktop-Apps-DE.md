@@ -4,33 +4,37 @@
 
 ---
 
-Der App Store enthält Programme, die speziell für **PY16OS** entwickelt wurden.
+Der App Store enthält Inhalte für **PY16OS**.
 
-## Was ist PY16OS?
+## Was PY16OS ist
 
-PY16OS ist eine fensterbasierte Desktop-Umgebung auf Basis der PY16-Fantasy-Konsole. Sie unterstützt einen Desktop, Fenster, Icons und installierbare Anwendungen. Der App Store zeigt Hilfsprogramme, Werkzeuge, Spiele und passende Assets.
+PY16OS ist eine fensterbasierte Desktop-Umgebung auf Basis der PY16 Fantasy Console, mit Taskleiste, sieben eingebauten Apps und einem Plugin-System für weitere Apps. Der App Store liefert dafür 10 Anwendungen und 6 Spiele.
 
-[![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
+![MAHJONG auf dem PY16OS-Desktop](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png)
 
-[PY16OS-Cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [Anwendungsbibliothek](Application-Library-DE)
+[![Gameplay ansehen](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
 
-## Beispielkategorien
+[PY16OS-Cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [PY16OS-Handbuch im PY16-Wiki](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Handbuch)
+
+## Apps installieren
+
+Nutze die STORE-App in PY16OS oder kopiere die `.py`-Datei und das Icon einer App in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+
+## App-Kategorien
 
 - Produktivität: **CALENDAR**, **SHEETS**
 - Werkzeuge: **QRCODE**, **WEATHER**, **NEWS**
 - KI / Chat: **OLLAMA**
-- Grafik: **B-IMG**, **CANVAS256**
+- Grafik: **[B-IMG](B-IMG-DE)**, **[CANVAS256](Canvas256-DE)**
 - Finanzen: **CRYPTO**, **EXCHANGE**
+- Spiele: [ARKANOID](Arkanoid-DE), [MAHJONG](Mahjong-DE), [MINEN](Minesweeper-DE), [OICHIKABU](Oichi-Kabu-DE), [SUDOKU](Sudoku-DE), [V-POKER](Video-Poker-DE)
 
-## Anwendungsentwicklung
+Details, Voraussetzungen und Sprachen: [Anwendungsbibliothek](Application-Library-DE).
 
-Im [PY16-Hauptrepository](https://github.com/ProfPlanloz/py16) gibt es eine KI-Kurzanleitung zum Erstellen von PY16OS-Plugins: `ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`.
+**Bekanntes Problem (PY16OS 1.1):** PY16OS gibt Rechtsklick und X-Taste noch nicht an Apps weiter. Funktionen, die darauf aufbauen, etwa die Pause in ARKANOID oder Flaggen in MINEN, funktionieren derzeit nicht.
 
-Die Anwendungen aus dem App Store eignen sich als Beispiele für die Entwicklung eigener kompatibler Programme.
+## App-Entwicklung
 
-## Vorschläge für spätere Ergänzungen
+Jede App ist eine einzelne Python-Datei. Das PY16-Wiki erklärt die Schnittstelle und wie du eine eigene App schreibst und installierst: [Plugin-Schnittstelle](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Plugins) · [Eine eigene PY16OS-App schreiben](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-App) · [PY16OS für Fortgeschrittene](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Fortgeschritten).
 
-- Screenshots des Desktops und einzelner Anwendungen
-- Demo-Videos oder Shorts
-- Eine kurze Installationsanleitung
-- Empfohlene Anwendungen für den Einstieg
+Das PY16-Repository enthält außerdem einen KI-Spickzettel für PY16OS-Apps: [`ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`](https://github.com/ProfPlanloz/py16/blob/main/ai_cheatsheets/ai_cheatsheet%28py16OS_apps%29.md). Auch die Apps im App Store sind gute Beispiele.

@@ -8,19 +8,26 @@
 
 **Zahlenrätsel** · PY16OS-Spiel
 
-Ein klassisches 9×9-Sudoku in einem PY16OS-Fenster.
+Ein klassisches 9×9-Sudoku in einem PY16OS-Fenster mit drei Schwierigkeitsstufen (EINFACH, MITTEL, SCHWER).
+
+![SUDOKU in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/sudoku_app.png)
+
+*Screenshot aus PY16OS.*
 
 ## Spiel herunterladen
 
+Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+
 **[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.p16img)
-
-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
-
-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
 
 ## Steuerung
 
-Wähle ein Feld und benutze den Ziffernblock im Fenster zur Eingabe.
+| Eingabe | Aktion |
+| --- | --- |
+| Feld anklicken | Auswählen |
+| 1–9 im Ziffernblock | Ziffer eintragen |
+| X im Ziffernblock | Feld leeren |
+| EINFACH / MITTEL / SCHWER | Neues Rätsel in der gewählten Stufe |
 
 ## Spieldetails
 
@@ -28,13 +35,9 @@ Wähle ein Feld und benutze den Ziffernblock im Fenster zur Eingabe.
 | --- | --- |
 | Version | 1.0 |
 | Erstellt (Katalog) | 2026-06-01 |
-| Spielsprachen | EN |
+| Spielsprachen | DE |
 | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
 | Lizenz (Katalog) | GPL V3 |
-
-## Medien
-
-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
 
 [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py)
 

@@ -29,8 +29,12 @@ Der App Store enthält unterschiedliche Dateitypen aus dem PY16-Ökosystem.
 | `p16mov/` | Bewegungs- und Animationsdateien |
 | `p16sheet/` | Sheet-basierte Animationen |
 | `license/` | Lizenzdateien |
-| `previews/` | Vorschaubilder |
+| `previews/` | Vorschaubilder: `games/` (Spiele-Screenshots), `apps/` (App-Screenshots und Icons), `canvas/`, `icons/`, `animations/` |
+
+## Auf deinem PY16
+
+Die STORE-App legt Apps in `apps/` ab und alles andere in `downloads/`: [Inhalte installieren](Installing-Content-DE).
 
 ## Weiterführende Dokumentation
 
-Das [PY16-Hauptprojekt](https://github.com/ProfPlanloz/py16) enthält die Dokumentation der Laufzeitumgebung und Kurzanleitungen zu den Dateiformaten.
+Das PY16-Wiki beschreibt die Formate im Detail: [Asset-Formate](https://github.com/ProfPlanloz/py16/wiki/DE-Asset-Formate) · [Cartridge-Spezifikation](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridge-Format) · [PDF-Format](https://github.com/ProfPlanloz/py16/wiki/DE-PDF-Format). Das [PY16-Hauptprojekt](https://github.com/ProfPlanloz/py16) enthält außerdem Kurzanleitungen zu den Formaten.

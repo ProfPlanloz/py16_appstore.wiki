@@ -4,36 +4,35 @@
 
 ---
 
-Dieses Wiki dokumentiert die Inhalte des **PY16 App Store**.
+Der **PY16 App Store** ist die Bibliothek für Spiele, Apps und Assets der PY16 Fantasy Console und von PY16OS. Dieses Wiki beschreibt jeden Eintrag und wie du ihn nutzt.
 
 ## Was der App Store enthält
 
-- Spiele und Cartridges in `carts/`
-- PY16OS-Anwendungen in `apps/`
-- Canvas-Grafiken in `p16canvas/`
-- Icons in `p16img/`
-- Animationen in `p16mov/` und `p16sheet/`
-- Den Katalogindex in `index.json`
+- 9 PDF-Cartridges in `carts/`: 7 Spiele, die Boot Cart und PY16OS
+- 16 PY16OS-Apps in `apps/`: 10 Anwendungen und 6 Spiele
+- 11 Wallpaper in `p16canvas/`, 11 Icons in `p16img/`, 2 Animationen in `p16mov/` und `p16sheet/`
+- Screenshots und Vorschauen in `previews/`
+- Den Katalog [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 
-## So verwendest du die Inhalte
+## Drei Wege zum Start
 
 ### 1. Eine Cartridge spielen
 
-Installiere die [PY16 Fantasy Console](https://github.com/ProfPlanloz/py16#installation), lade eine Cartridge aus der [Bibliothek](https://github.com/ProfPlanloz/py16_appstore/tree/main/carts) herunter und öffne sie in PY16. PDF-Cartridges enthalten eingebetteten Spielcode und können Titelgrafiken und Anleitungen enthalten. Kompatible Spiele lassen sich auch mit dem [PY16 Web Player](https://profplanloz.github.io/py16-web-player/) spielen; nicht alle Cartridges und Desktop-Anwendungen werden im Browser unterstützt.
+[Installiere PY16](https://github.com/ProfPlanloz/py16/wiki/DE-Installation), wähle ein Spiel in der [Spielebibliothek](Game-Library-DE), lade die PDF herunter und lade sie in PY16 ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridges)). Jede Spieleseite hat außerdem einen Link, um das Spiel ohne Installation im [Web Player](https://profplanloz.github.io/py16-web-player/) auszuprobieren; nicht jedes Spiel läuft im Browser.
 
-### 2. PY16OS-Anwendungen verwenden
+### 2. PY16OS nutzen
 
-Im Ordner `apps/` liegen Anwendungen für PY16OS. Sie sind im Index erfasst und eignen sich als Beispiele für eigene Desktop-Programme. Siehe [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE).
+Lade die [PY16OS-Cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16os.pdf) herunter und starte sie in PY16. Mit der STORE-App installierst du Apps und Spiele per Klick: [Inhalte installieren](Installing-Content-DE). Das [PY16OS-Handbuch](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Handbuch) im PY16-Wiki erklärt den Desktop.
 
-### 3. Assets weiterverwenden
+### 3. Assets wiederverwenden
 
-Entdecke Hintergrundbilder (`.p16canvas`), Icons (`.p16img`) und Animationen (`.p16mov`, `.p16sheet`). Prüfe vor der Weiterverwendung die angegebene Lizenz.
+Stöbere in den [Wallpapern](Wallpaper-Gallery-DE), [Icons](Icon-Gallery-DE) und [Animationen](Animation-Gallery-DE) und bearbeite sie mit [CANVAS256](Canvas256-DE) oder [B-IMG](B-IMG-DE). Prüfe vor der Weiterverwendung die angegebene Lizenz.
 
-**Sicherheit:** Die native PY16-Konsole führt Cartridges nicht in einer Sandbox aus. Cartridges und Python-Anwendungen enthalten ausführbaren Code; verwende nur Software aus vertrauenswürdigen Quellen.
+**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
 
 ## Empfohlene nächste Seiten
 
-- [Spielebibliothek](Game-Library-DE)
-- [Anwendungsbibliothek](Application-Library-DE)
+- [Inhalte installieren](Installing-Content-DE)
+- [Spielebibliothek](Game-Library-DE) · [Anwendungsbibliothek](Application-Library-DE)
 - [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
-- [Dateitypen und Formate](File-Types-and-Formats-DE)
+- [PY16-Wiki](https://github.com/ProfPlanloz/py16/wiki): Handbuch zur Konsole, zu PY16OS und zur Spieleentwicklung

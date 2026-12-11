@@ -4,58 +4,63 @@
 
 ---
 
-Diese Seite beschreibt, wie neue Inhalte zum PY16 App Store hinzugefügt werden.
+Diese Seite beschreibt, wie neue Inhalte in den PY16 App Store kommen.
 
 ## Typischer Ablauf
 
-1. Erstelle oder exportiere den Inhalt.
-2. Speichere ihn im passenden Repository-Ordner.
-3. Ergänze oder aktualisiere den Eintrag in `index.json`.
-4. Füge bei Bedarf Screenshots oder GIFs hinzu.
-5. Aktualisiere bei wichtigen Inhalten das englische und deutsche Wiki.
+1. **Inhalt erstellen oder exportieren.** Fülle bei einer Cartridge den `@manual`-Block mit `@description`, `@controls` und `@credits` ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridges)); die Wiki-Seiten übernehmen Beschreibung und Steuerung von dort.
+2. **Im passenden Ordner ablegen** (Tabelle unten). Dateinamen klein und ohne Leerzeichen; jeder Dateiname darf im Repository nur einmal vorkommen.
+3. **Eintrag in `index.json` ergänzen**, nach der [Index-Spezifikation](Index-Specification-DE) und ihrer Checkliste.
+4. **Einmal mit dem STORE installieren**, damit sicher alle Pfade stimmen.
+5. **Vorschauen ergänzen** (Tabelle unten).
+6. **Wiki-Seite anlegen** auf Englisch und Deutsch, wenn es ein Spiel oder eine App ist.
 
-## Empfohlene Ordnerstruktur
+## Ordner
 
-| Inhaltstyp | Speicherort |
+| Inhaltstyp | Ablageort |
 | --- | --- |
 | Spiel oder Cartridge | `carts/` |
-| PY16OS-Anwendung | `apps/<app-name>/` |
-| Hintergrundbild / Canvas-Grafik | `p16canvas/` |
+| PY16OS-App | `apps/<app-name>/` mit `.py` und `.p16img` |
+| Wallpaper / Canvas-Grafik | `p16canvas/` |
 | Icon | `p16img/` |
 | Animation | `p16mov/`, `p16sheet/` |
-| Screenshots (Vorschlag) | `screenshots/<entry-id>/` |
 
-## Empfohlene Medien
+## Vorschauen
 
-- Screenshots des Titelbildschirms
-- Gameplay-Screenshots
-- Animierte GIFs
-- Optionale Videolinks
+| Inhalt | Datei | Größe |
+| --- | --- | --- |
+| Cartridge | `previews/games/<id>_title.png` und `<id>_play.png` | 512 × 448 (2 × Bildschirm) |
+| PY16OS-Spiel | `previews/games/<id>.png` | 512 × 448, Desktop mit App-Fenster |
+| App-Icon | `previews/apps/icons/<id>.png` | 128 × 128 (4 × das 32 × 32-Icon) |
+| Wallpaper / Icon / Animation | `previews/canvas/`, `previews/icons/`, `previews/animations/` | wie in den Galerien |
+
+Mache Screenshots in PY16 oder nimm ein GIF auf (siehe Aufnahme im PY16-Wiki) und vergrößere Pixelgrafik ohne Glättung. Binde Bilder über Raw-Links von GitHub ein, damit sie in README und Wiki funktionieren, zum Beispiel `https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png`.
 
 ## Vorlage für eine Spieleseite
 
 ```markdown
-# Spieltitel
+# Game Title
 
-Kurzbeschreibung.
+**🇬🇧 English** | [🇩🇪 Deutsch](Game-Title-DE)
 
-![Titelbildschirm](RAW_IMAGE_URL)
+**Genre** · PDF cartridge
 
-## Download
-- [PDF-Cartridge](LINK)
+Short description, based on @description in the cartridge.
 
-## Genre
-Genre eintragen.
+| Title screen | Gameplay |
+| :---: | :---: |
+| ![Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_title.png) | ![Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_play.png) |
 
-## Lizenz
-Lizenz eintragen.
+## Get the game
+Download link · "Try it in the Web Player" link
 
-## Hinweise
-Steuerung, Entwicklungshinweise oder Videolinks.
+## Controls
+Table from @controls in the cartridge.
+
+## Game details
+Version, created, languages, credits, license (from index.json)
 ```
 
 ## Beide Sprachen pflegen
 
-Verwende `Page-Name.md` für Englisch und `Page-Name-DE.md` für Deutsch. Verlinke beide Seiten am Anfang miteinander und achte darauf, dass Navigationslinks zur jeweiligen Sprachversion führen. Dateipfade, Screenshots, Versionen und Lizenzangaben sollten übereinstimmen. Screenshots können gemeinsam verwendet werden.
-
-Dieses Wiki ist ein lebendiger Katalog: Eine klare Struktur und einige gut präsentierte Seiten sind ein guter Ausgangspunkt.
+Verwende `Seitenname.md` für Englisch und `Seitenname-DE.md` für Deutsch. Verlinke das Seitenpaar oben und lass die Navigation auf die passende Sprache zeigen. Halte Dateipfade, Screenshots, Versionen und Lizenzangaben einheitlich; Screenshots können gemeinsam genutzt werden.

@@ -8,37 +8,48 @@
 
 **Twin-Stick-Shooter / Horror** · PDF-Cartridge
 
-Ein Twin-Stick-Shooter mit Horror-Thematik für die PY16 Fantasy Console.
+Ein 1996 eröffneter, verlassener Freizeitpark ist zur illegalen Live-Show geworden. Kämpfe dich durch 5 Themenzonen mit 20 Arenen, wähle verzweigte Routen, besiege 5 Bosse und erreiche den Kontrollraum, um zu entkommen. Acht Waffen mit begrenzter Munition, Kombos bis 5×, Zuschauerabstimmungen zwischen den Wellen und Koop für zwei Spieler mit Gamepads.
 
-![Killerland99-Wallpaper – Artwork, kein Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/killerland99.png)
+| Titelbild | Spielszene |
+| :---: | :---: |
+| ![Killerland99 – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_title.png) | ![Killerland99 – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_play.png) |
 
-*Passendes Wallpaper (kein Gameplay-Screenshot). * · [Wallpaper-Galerie](Wallpaper-Gallery-DE)
+*Screenshots aus der PY16-Engine.*
 
 ## Spiel herunterladen
 
 **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/killerland99.pdf)
 
-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
 
-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
+[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fkillerland99.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
 
 ## Steuerung
 
-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
+| Eingabe | Aktion |
+| --- | --- |
+| Pfeiltasten / Steuerkreuz | In 8 Richtungen bewegen |
+| W A S D | In 8 Richtungen schießen (Tastatur) |
+| Gamepad-Aktionstasten | Schießen (Belegung beim ersten Start einrichten) |
+| Maus + Linksklick | Zielen und schießen (1 Spieler) |
+| Leertaste / Back | Dash: kurz unverwundbar, mit Abklingzeit |
+| Enter / Start | Start, bestätigen, nächste Story-Karte |
+| Leertaste / Back im Titelbild | Musik an/aus |
+| Leertaste / Back in der Story | Story überspringen |
+| Shift / LB | Gamepad-Feuertasten einrichten |
+| Start + Back gleichzeitig | Zurück zum PY16-BIOS |
 
 ## Spieldetails
 
 | Feld | Angabe |
 | --- | --- |
-| Version | 1.0 |
+| Version | 1.7 |
 | Erstellt (Katalog) | 2025-12-07 |
 | Spielsprachen | EN |
 | Mitwirkende (Katalog) | PROFPLANLOZ / CHATGPT / CLAUDE |
 | Lizenz (Katalog) | GPL V3 |
 
-## Medien
-
-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+Passendes Artwork: [Killerland99-Wallpaper](Wallpaper-Gallery-DE)
 
 [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 

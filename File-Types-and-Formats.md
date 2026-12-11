@@ -29,8 +29,12 @@ The App Store includes several content types used across the PY16 ecosystem.
 | `p16mov/` | Motion / animation files |
 | `p16sheet/` | Sheet-based animations |
 | `license/` | License-related files |
-| `previews/` | Preview images |
+| `previews/` | Preview images: `games/` (game screenshots), `apps/` (app screenshots and icons), `canvas/`, `icons/`, `animations/` |
+
+## On your PY16
+
+The STORE app puts apps into `apps/` and everything else into `downloads/`: [Installing content](Installing-Content).
 
 ## Related documentation
 
-The [main PY16 project](https://github.com/ProfPlanloz/py16) contains runtime documentation and format-oriented cheat sheets.
+The PY16 wiki describes the formats in detail: [Asset formats](https://github.com/ProfPlanloz/py16/wiki/EN-Asset-Formats) · [Cartridge specification](https://github.com/ProfPlanloz/py16/wiki/EN-Cartridge-Format) · [PDF format](https://github.com/ProfPlanloz/py16/wiki/EN-PDF-Format). The [main PY16 project](https://github.com/ProfPlanloz/py16) also contains format cheat sheets.

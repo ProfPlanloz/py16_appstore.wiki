@@ -10,17 +10,25 @@
 
 Ein Video-Poker-Desktop-Spiel mit Kartenauswahl, Nachziehen und Auswertung der Kartenhand.
 
+![VPOKER / V-POKER in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/vpoker_app.png)
+
+*Screenshot aus PY16OS.*
+
 ## Spiel herunterladen
+
+Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
 
 **[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.p16img)
 
-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
-
-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
-
 ## Steuerung
 
-Starte mit DEAL, klicke auf Karten zum Behalten und schließe die Hand mit DRAW ab.
+| Eingabe | Aktion |
+| --- | --- |
+| BET 1 / MAX | Einsatz um eins erhöhen / Höchsteinsatz |
+| DEAL | Fünf Karten austeilen |
+| Karte anklicken | Halten oder freigeben |
+| DRAW | Nicht gehaltene Karten tauschen |
+| PAYS | Gewinntabelle anzeigen |
 
 ## Spieldetails
 
@@ -31,10 +39,6 @@ Starte mit DEAL, klicke auf Karten zum Behalten und schließe die Hand mit DRAW 
 | Spielsprachen | EN |
 | Mitwirkende (Katalog) | PROFPLANLOZ / GEMINI |
 | Lizenz (Katalog) | GPL V3 |
-
-## Medien
-
-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
 
 [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py)
 

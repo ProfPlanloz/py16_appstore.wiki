@@ -4,58 +4,63 @@
 
 ---
 
-This page describes a workflow for adding new content to the PY16 App Store.
+This page describes how to add new content to the PY16 App Store.
 
 ## Typical workflow
 
-1. Create or export the content.
-2. Store it in the appropriate repository folder.
-3. Add or update the entry in `index.json`.
-4. Optionally add screenshots or GIFs.
-5. Update the Wiki in English and German if the content is featured.
+1. **Create or export the content.** For a cartridge, fill in the `@manual` block with `@description`, `@controls` and `@credits` ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/EN-Cartridges)); the wiki pages take their description and controls from there.
+2. **Store it in the right folder** (table below). Use lowercase file names without spaces; file names must be unique across the repository.
+3. **Add an entry to `index.json`** following the [Index Specification](Index-Specification) and its checklist.
+4. **Install it once with the STORE** to make sure every path works.
+5. **Add previews** (table below).
+6. **Add a wiki page** in English and German if the content is a game or app.
 
-## Suggested folder usage
+## Folders
 
 | Content type | Location |
 | --- | --- |
 | Game or cartridge | `carts/` |
-| PY16OS app | `apps/<app-name>/` |
+| PY16OS app | `apps/<app-name>/` with `.py` and `.p16img` |
 | Wallpaper / canvas art | `p16canvas/` |
 | Icon | `p16img/` |
 | Animation | `p16mov/`, `p16sheet/` |
-| Screenshots (suggested) | `screenshots/<entry-id>/` |
 
-## Suggested media additions
+## Previews
 
-- Title screenshots
-- Gameplay screenshots
-- Animated GIFs
-- Optional video links
+| Content | File | Size |
+| --- | --- | --- |
+| Cartridge | `previews/games/<id>_title.png` and `<id>_play.png` | 512 × 448 (2 × screen) |
+| PY16OS game | `previews/games/<id>.png` | 512 × 448, desktop with the app window |
+| App icon | `previews/apps/icons/<id>.png` | 128 × 128 (4 × the 32 × 32 icon) |
+| Wallpaper / icon / animation | `previews/canvas/`, `previews/icons/`, `previews/animations/` | as in the galleries |
 
-## Suggested game page template
+Take screenshots in PY16 or record a GIF (see Recording in the PY16 wiki) and scale pixel art up without smoothing. Reference images with raw GitHub links so they work in the README and the wiki, for example `https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png`.
+
+## Game page template
 
 ```markdown
 # Game Title
 
-Short description.
+**🇬🇧 English** | [🇩🇪 Deutsch](Game-Title-DE)
 
-![Title Screen](RAW_IMAGE_URL)
+**Genre** · PDF cartridge
 
-## Download
-- [PDF cartridge](LINK)
+Short description, based on @description in the cartridge.
 
-## Genre
-Genre goes here.
+| Title screen | Gameplay |
+| :---: | :---: |
+| ![Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_title.png) | ![Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_play.png) |
 
-## License
-License goes here.
+## Get the game
+Download link · "Try it in the Web Player" link
 
-## Notes
-Controls, development notes or video links.
+## Controls
+Table from @controls in the cartridge.
+
+## Game details
+Version, created, languages, credits, license (from index.json)
 ```
 
 ## Maintaining both languages
 
-Use `Page-Name.md` for English and `Page-Name-DE.md` for German. Add links between the pair at the top and ensure navigation points to the appropriate language. Keep file paths, screenshots, versions and license information consistent. Screenshots can be shared.
-
-This Wiki is a living catalog: a clear structure and a few well-presented pages are a good starting point.
+Use `Page-Name.md` for English and `Page-Name-DE.md` for German. Link the pair at the top and make navigation point to the matching language. Keep file paths, screenshots, versions and license information consistent; screenshots can be shared.

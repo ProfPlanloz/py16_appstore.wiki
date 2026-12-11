@@ -8,7 +8,7 @@
 
 Willkommen in der Inhaltsbibliothek für die **PY16 Fantasy Console** und **PY16OS**. Entdecke spielbare PDF-Cartridges, Desktop-Anwendungen und kreative Assets für das PY16-Ökosystem.
 
-**[Erste Schritte](Getting-Started-DE)** · **[Web Player öffnen](https://profplanloz.github.io/py16-web-player/)** · [App-Store-Repository](https://github.com/ProfPlanloz/py16_appstore)
+**[Erste Schritte](Getting-Started-DE)** · **[Inhalte installieren](Installing-Content-DE)** · **[Web Player öffnen](https://profplanloz.github.io/py16-web-player/)** · [App-Store-Repository](https://github.com/ProfPlanloz/py16_appstore)
 
 Der Web Player unterstützt kompatible Cartridges; nicht alle Spiele oder Desktop-Anwendungen laufen im Browser.
 
@@ -26,19 +26,13 @@ Der Web Player unterstützt kompatible Cartridges; nicht alle Spiele oder Deskto
 
 ## Ausgewählte Spiele
 
-Entdecke sechs ausgewählte Titel und ihre individuellen Spieleseiten.
+Sechs ausgewählte Titel; jede Spieleseite hat Screenshots, Steuerung und Download.
 
-| [PY16 Casino](PY16-Casino-DE) | [Killerland99](Killerland99-DE) |
-| :--- | :--- |
-| Casino-Sammlung · fünf Spiele und Erfolge | Horror-Twin-Stick-Shooter |
-
-| [MicroCity 16](MicroCity-16-DE) | [PY16 Backgammon](PY16-Backgammon-DE) |
-| :--- | :--- |
-| Städtebau-Simulation | Klassisches Brettspiel |
-
-| [Tux Adventure](Tux-Adventure-DE) | [CUP16](CUP16-DE) |
-| :--- | :--- |
-| Jump-and-Run-Abenteuer | Fußball |
+| | |
+| :---: | :---: |
+| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_play.png" width="240" alt="PY16 Casino">](PY16-Casino-DE)<br>**[PY16 Casino](PY16-Casino-DE)**<br>Casino-Sammlung · fünf Spiele | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_play.png" width="240" alt="Killerland99">](Killerland99-DE)<br>**[Killerland99](Killerland99-DE)**<br>Horror-Twin-Stick-Shooter |
+| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_play.png" width="240" alt="MicroCity 16">](MicroCity-16-DE)<br>**[MicroCity 16](MicroCity-16-DE)**<br>Städtebau-Simulation | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_play.png" width="240" alt="PY16 Backgammon">](PY16-Backgammon-DE)<br>**[PY16 Backgammon](PY16-Backgammon-DE)**<br>Klassisches Brettspiel |
+| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_play.png" width="240" alt="Tux Adventure">](Tux-Adventure-DE)<br>**[Tux Adventure](Tux-Adventure-DE)**<br>Jump-’n’-Run-Abenteuer | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png" width="240" alt="CUP16">](CUP16-DE)<br>**[CUP16](CUP16-DE)**<br>Fußball für bis zu vier Spieler |
 
 **[Zur Spielebibliothek →](Game-Library-DE)**
 
@@ -57,7 +51,7 @@ Eine Auswahl originaler PY16-Canvas-Grafiken aus dem App Store. Klicke auf ein B
 
 Entdecke die Desktop-Umgebung mit Fenstern sowie Grafikprogramme, Kalender, CSV-Werkzeuge, Netzwerk-Anwendungen und Spiele.
 
-[Über PY16OS](PY16OS-and-Desktop-Apps-DE) · [Anwendungen ansehen](Application-Library-DE)
+[Über PY16OS](PY16OS-and-Desktop-Apps-DE) · [Anwendungen ansehen](Application-Library-DE) · [Inhalte installieren](Installing-Content-DE)
 
 ---
 
@@ -69,27 +63,6 @@ Entwickle eigene Spiele, Anwendungen und Grafiken und erfahre, wie der Katalog a
 - [Index-Spezifikation](Index-Specification-DE) · [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
 - [Eigene Inhalte beitragen](Contributing-Content-DE)
 
-<details>
-<summary>Vorschlag für die Medienverwaltung</summary>
-
-Speichere Bilder beispielsweise wie unten gezeigt im Repository. Die Pfade sind Beispiele für zukünftige Screenshots, keine bereits vorhandenen Bilder. Über Raw-GitHub-Links lassen sich dieselben Medien in README und Wiki verwenden.
-
-```text
-screenshots/
-├── py16casino/
-│   ├── title.png
-│   ├── gameplay.png
-│   └── gameplay.gif
-├── killerland99/
-├── microcity_16/
-└── py16os/
-```
-
-```markdown
-![PY16 Casino Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/py16casino/gameplay.png)
-```
-
-</details>
 
 ## Das PY16-Ökosystem
 
@@ -99,6 +72,7 @@ screenshots/
 | [PY16 Studio](https://github.com/ProfPlanloz/py16_studio) | Kreativ- und Entwicklungswerkzeuge |
 | [PY16 Web Player](https://profplanloz.github.io/py16-web-player/) | Kompatible Cartridges im Browser spielen |
 | [PY16 App Store](https://github.com/ProfPlanloz/py16_appstore) | Spiele, Anwendungen und Assets |
+| [PY16-Wiki](https://github.com/ProfPlanloz/py16/wiki) | Handbuch zur Konsole, zu PY16OS und zur Spieleentwicklung |
 
 **Sicherheit:** Native PY16-Cartridges und Python-Anwendungen enthalten ausführbaren Code und werden von der nativen Konsole nicht in einer Sandbox ausgeführt. Verwende nur Inhalte aus vertrauenswürdigen Quellen.
 

@@ -11,11 +11,11 @@ Entdecke die Hintergrundbilder für PY16OS. Die verfügbaren Vorschauen zeigen n
 
 ## Wallpaper-Sammlung
 
-| Boat | CARSTLE |
+| Boat | Castle |
 | :---: | :---: |
-| [![Boat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [![CARSTLE](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png) |
+| [![Boat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [![Castle](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png) |
 | Urheberangabe: Gemini | Urheberangabe: Gemini |
-| [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/boat.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/boat.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/carstel.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/carstel.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png) |
+| [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/boat.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/boat.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/castle.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/castle.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png) |
 
 | Forest | Forest 2 |
 | :---: | :---: |

@@ -10,17 +10,25 @@
 
 A video-poker desktop game with card selection, drawing and hand evaluation.
 
+![VPOKER / V-POKER in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/vpoker_app.png)
+
+*Screenshot taken in PY16OS.*
+
 ## Get the game
+
+Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
 
 **[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.p16img)
 
-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
-
-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
-
 ## Controls
 
-Use DEAL to start, click cards to hold them, then use DRAW to finish the hand.
+| Input | Action |
+| --- | --- |
+| BET 1 / MAX | Raise the bet by one / bet the maximum |
+| DEAL | Deal five cards |
+| Click a card | Hold or release it |
+| DRAW | Replace the cards you did not hold |
+| PAYS | Show the payout table |
 
 ## Game details
 
@@ -31,10 +39,6 @@ Use DEAL to start, click cards to hold them, then use DRAW to finish the hand.
 | Game languages | EN |
 | Credits (catalog) | PROFPLANLOZ / GEMINI |
 | License (catalog) | GPL V3 |
-
-## Media
-
-Gameplay screenshots and videos are not yet linked on this page.
 
 [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py)
 
