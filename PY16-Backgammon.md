@@ -22,7 +22,8 @@ Backgammon Deluxe against a CPU opponent with four difficulty levels and six per
 
 Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
 
-[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16_backgammon.pdf) – browser compatibility has not been checked for this game yet.
+[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16_backgammon.pdf) 
+
 
 ## Controls
 

@@ -22,7 +22,8 @@ Ein vollständiges Schachspiel für PY16: Spiele gegen die eingebaute KI, die au
 
 Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
 
-[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16chess_sunfish.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16chess_sunfish.pdf) 
+
 
 ## Steuerung
 

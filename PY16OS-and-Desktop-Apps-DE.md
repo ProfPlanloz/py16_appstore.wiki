@@ -31,7 +31,6 @@ Nutze die STORE-App in PY16OS oder kopiere die `.py`-Datei und das Icon einer Ap
 
 Details, Voraussetzungen und Sprachen: [Anwendungsbibliothek](Application-Library-DE).
 
-**Bekanntes Problem (PY16OS 1.1):** PY16OS gibt Rechtsklick und X-Taste noch nicht an Apps weiter. Funktionen, die darauf aufbauen, etwa die Pause in ARKANOID oder Flaggen in MINEN, funktionieren derzeit nicht.
 
 ## App-Entwicklung
 

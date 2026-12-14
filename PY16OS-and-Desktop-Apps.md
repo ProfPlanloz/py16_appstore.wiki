@@ -31,7 +31,6 @@ Use the STORE app inside PY16OS, or copy an app's `.py` file and icon into the `
 
 Details, requirements and languages: [Application Library](Application-Library).
 
-**Known issue (PY16OS 1.1):** PY16OS does not pass right-clicks and the X key to apps yet. Functions that rely on them, such as pausing ARKANOID or setting flags in MINEN, do not work at the moment.
 
 ## App development
 
