@@ -22,7 +22,7 @@ Fünf Casinospiele in einer Cartridge, mit einem Hafen-Titelbild, das von Tag zu
 
 *Screenshots aus der PY16-Engine.*
 
-[![Gameplay-Video auf YouTube](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
+[![Gameplay-Video auf YouTube](https://img.youtube.com/vi/7Yw5jSGzeT8/hqdefault.jpg)](https://www.youtube.com/shorts/7Yw5jSGzeT8)
 
 ## Spiel herunterladen
 

@@ -22,7 +22,7 @@ Five casino games in one cartridge, with a harbour title screen that changes fro
 
 *Screenshots taken in the PY16 engine.*
 
-[![Watch gameplay on YouTube](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
+[![Watch gameplay on YouTube](https://img.youtube.com/vi/ZqpzzdbSDKY/hqdefault.jpg)](https://www.youtube.com/shorts/ZqpzzdbSDKY)
 
 ## Get the game
 

@@ -16,6 +16,8 @@ An abandoned amusement park from 1996 has become an illegal live show. Fight thr
 
 *Screenshots taken in the PY16 engine.*
 
+[![Watch gameplay on YouTube](https://img.youtube.com/vi/D3B3wj6j2gY/hqdefault.jpg)](https://www.youtube.com/shorts/D3B3wj6j2gY)
+
 ## Get the game
 
 **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/killerland99.pdf)

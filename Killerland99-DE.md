@@ -16,6 +16,8 @@ Ein 1996 eröffneter, verlassener Freizeitpark ist zur illegalen Live-Show gewor
 
 *Screenshots aus der PY16-Engine.*
 
+[![Watch gameplay on YouTube](https://img.youtube.com/vi/LntN1kz9Qco/hqdefault.jpg)](https://www.youtube.com/shorts/LntN1kz9Qco)
+
 ## Spiel herunterladen
 
 **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/killerland99.pdf)
